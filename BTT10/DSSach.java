@@ -36,7 +36,8 @@ public class DSSach {
         for (Sach s : ds) {
             System.out.println(s);
         }
-    }
+           System.out.println("Tong tien tat ca cac sach = " + tongTatCa());
+ }
 
     public void thongKe() {
         int demGK = 0, demTK = 0;
@@ -53,4 +54,11 @@ public class DSSach {
         System.out.println("Sach giao khoa: " + demGK + " cuon, tong thanh tien = " + tongGK);
         System.out.println("Sach tham khao: " + demTK + " cuon, tong thanh tien = " + tongTK);
     }
+    public double tongTatCa() {
+    double tong = 0;
+    for (Sach s : ds) {
+        tong += s.tinhThanhTien();
+    }
+    return tong;
+}
 }
